@@ -1,36 +1,57 @@
 class Solution {
     public boolean isUgly(int n) {
 
-        if(n <= 0) return false;
+// Solution 2 :
 
-        if(n == 1) return true;
+    if(n <= 0){
+        return false;
+    }
 
+    
 
-        ArrayList<Integer> list = new ArrayList<>();
-        while(n % 2 == 0){
-            list.add(2);
+    int[] arr = {2,3,5};
 
-            n /= 2;
+    for(int no : arr){
+        while(n % no == 0){
+            n /= no;
         }
+    }
 
-        for(int i=3; i<=Math.sqrt(n); i += 2){
-            while(n % i == 0){
-                list.add(i);
-                n /= i;
-            }
+    return n == 1;
+
+
+// Solution 1 : 
+
+        // if(n <= 0) return false;
+
+        // if(n == 1) return true;
+
+
+        // ArrayList<Integer> list = new ArrayList<>();
+        // while(n % 2 == 0){
+        //     list.add(2);
+
+        //     n /= 2;
+        // }
+
+        // for(int i=3; i<=Math.sqrt(n); i += 2){
+        //     while(n % i == 0){
+        //         list.add(i);
+        //         n /= i;
+        //     }
             
-        }
+        // }
 
-        if(n > 1){
-            list.add(n);
-        }
+        // if(n > 1){
+        //     list.add(n);
+        // }
 
-        for(int i=0; i<list.size(); i++){
-            if(!(list.get(i) == 2 || list.get(i) == 3 || list.get(i) == 5)){
-                return false;
-            }
-        }
+        // for(int i=0; i<list.size(); i++){
+        //     if(!(list.get(i) == 2 || list.get(i) == 3 || list.get(i) == 5)){
+        //         return false;
+        //     }
+        // }
 
-        return true;
+        // return true;
     }
 }
