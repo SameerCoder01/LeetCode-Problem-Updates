@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/2798-number-of-employees-who-met-the-target) |
+| [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [2873-maximum-value-of-an-ordered-triplet-i](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/2873-maximum-value-of-an-ordered-triplet-i) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/0389-find-the-difference) |
 | [0461-hamming-distance](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/0461-hamming-distance) |
+| [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 ## Math
 |  |
 | ------- |
