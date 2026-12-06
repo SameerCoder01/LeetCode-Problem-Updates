@@ -1,24 +1,39 @@
 class Solution {
-    public int reverse(int x) {
-        int max = Integer.MAX_VALUE;
-        int min = Integer.MIN_VALUE;
 
-        int num = Math.abs(x);
-        long ans = 0;
+    // Solving it using Recursion :
 
-        while(num > 0){
-            int d = num % 10;
-            ans = ans*10 + d;
-            num /= 10;
+    public int fun(int rev, int num){
+        if(num == 0){
+            return rev;
         }
 
-        if(x < 0){
-            ans *= -1;
-        }
+        int digit = num % 10;
 
-        if(ans > max || ans < min){
+        if (rev > Integer.MAX_VALUE / 10 || (rev == Integer.MAX_VALUE / 10 && digit > 7)) {
             return 0;
         }
-        return (int)ans;
+        if (rev < Integer.MIN_VALUE / 10 || (rev == Integer.MIN_VALUE / 10 && digit < -8)) {
+            return 0;
+        }
+
+        rev = rev*10 + digit;
+        rev = fun(rev,num/10);
+
+        return rev;
+        
+        
+    }
+    public int reverse(int x) {
+
+        int n = Math.abs(x);
+        
+        int ans = fun(0,n);
+
+        if(x < 0){
+            return ans*-1;
+        }
+
+        return ans;
+
     }
 }
