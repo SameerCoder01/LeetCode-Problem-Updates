@@ -8,11 +8,17 @@ class Solution {
         }
 
         for(int i=0; i<operations.length; i++){
+
             int firstEle = operations[i][0];
+
             int idx = map.get(firstEle);
+
             int secEle = operations[i][1];
+
             nums[idx] = secEle;
+
             map.remove(firstEle);
+            
             map.put(secEle,idx);
         }
 
