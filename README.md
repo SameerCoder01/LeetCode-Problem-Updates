@@ -492,4 +492,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/2301-match-substring-after-replacement) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
