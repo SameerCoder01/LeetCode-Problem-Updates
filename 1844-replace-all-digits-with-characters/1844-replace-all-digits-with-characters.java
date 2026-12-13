@@ -7,8 +7,10 @@ class Solution {
 
             char prev = s.charAt(i-1);
 
-            int num = Integer.parseInt(String.valueOf(s.charAt(i)));
-            char shifted = (char)(prev + num);
+            // int shift_num = Integer.parseInt(String.valueOf(s.charAt(i)));
+            int shift_num = s.charAt(i) - '0';
+
+            char shifted = (char)(prev + shift_num);
             sb.setCharAt(i,shifted); // <-----------------------
 
         }
