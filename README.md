@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3146-permutation-difference-between-two-strings](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3146-permutation-difference-between-two-strings) |
 | [3522-calculate-score-after-performing-instructions](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3522-calculate-score-after-performing-instructions) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3934-smallest-unique-subarray](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3934-smallest-unique-subarray) |
 ## Sliding Window
 |  |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3280-convert-date-to-binary](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3280-convert-date-to-binary) |
 | [3498-reverse-degree-of-a-string](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3498-reverse-degree-of-a-string) |
 | [3522-calculate-score-after-performing-instructions](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3522-calculate-score-after-performing-instructions) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2294-partition-array-such-that-maximum-difference-is-k](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/2294-partition-array-such-that-maximum-difference-is-k) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/2966-divide-array-into-arrays-with-max-difference) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
@@ -334,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/0992-subarrays-with-k-different-integers) |
 | [1657-determine-if-two-strings-are-close](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/1657-determine-if-two-strings-are-close) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -418,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2294-partition-array-such-that-maximum-difference-is-k](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/2294-partition-array-such-that-maximum-difference-is-k) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/2966-divide-array-into-arrays-with-max-difference) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Quickselect
