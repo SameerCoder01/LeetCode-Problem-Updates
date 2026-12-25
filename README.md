@@ -236,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/0319-bulb-switcher) |
 | [0445-add-two-numbers-ii](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/0509-fibonacci-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/1248-count-number-of-nice-subarrays) |
@@ -526,4 +527,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
