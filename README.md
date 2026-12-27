@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3522-calculate-score-after-performing-instructions](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3522-calculate-score-after-performing-instructions) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3875-construct-uniform-parity-array-i](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -386,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3498-reverse-degree-of-a-string) |
 | [3522-calculate-score-after-performing-instructions](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3522-calculate-score-after-performing-instructions) |
 | [3842-toggle-light-bulbs](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/SameerCoder01/LeetCode-Problem-Updates/tree/master/3894-traffic-signal-color) |
 ## Union-Find
 |  |
 | ------- |
